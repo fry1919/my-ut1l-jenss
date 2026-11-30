@@ -1,0 +1,30 @@
+.componente {
+  width: 100%;
+  max-width: 360px;
+  margin: 24px auto 0;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.campo input,
+.campo button {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.campo button {
+  cursor: pointer;
+}
+
+.resultado {
+  min-height: 26px;
+  color: var(--text-h);
+}
