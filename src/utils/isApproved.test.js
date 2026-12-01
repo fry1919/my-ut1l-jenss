@@ -2,9 +2,9 @@ import { describe, it, expect } from 'vitest'
 import { isApproved } from './isApproved.js'
 
 describe('multi', () => {
-  var Aprobado = isApproved(5)  
-  var Suspenso  = isApproved(4)
-  var Fuera_rango = isApproved(-3)
+  var Aprobado = isApproved(-1)  
+  var Suspenso  = isApproved(5)
+  var Fuera_rango = isApproved(2)
   var Fuera_arriba = isApproved(15)
   
  
